@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+<!--    image view-->
+
+    <!--    product name-->
+    <ImageView
+        android:id="@+id/product_photo"
+        android:layout_width="match_parent"
+        android:layout_height="123dp"
+        android:layout_marginTop="10dp"
+        android:scaleType="fitCenter"
+        android:src="@mipmap/ic_launcher" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="product Name"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        android:id="@+id/product_name"/>
+
+<!--    Product description-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="product description"
+        android:textColor="@color/white"
+        android:textAlignment="center"
+        android:layout_margin="5dp"
+        android:id="@+id/product_description"/>
+
+<!--    product cost-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KES 100"
+        android:textAlignment="center"
+        android:textSize="16sp"
+        android:textColor="#FFC107"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:id="@+id/product_cost"/>
+
+<!--    purchase now button-->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Purchase now"
+        android:layout_marginBottom="10dp"
+        android:backgroundTint="@color/black"
+        android:id="@+id/purchase"/>
+
+</LinearLayout>

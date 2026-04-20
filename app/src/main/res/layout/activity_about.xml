@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#048A21"
+    tools:context=".AboutActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="About app"
+        android:textSize="40sp"
+        android:textColor="@color/white"
+        android:textAlignment="center"
+        android:background="@drawable/shape"
+        android:padding="5dp"
+        android:textStyle="bold"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/form_bg_shape"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:layout_margin="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Soko Garden is a digital marketplace that connects farmers and consumers, making it easy to buy and sell fresh, local produce.Fresh food,fair prices and convinience all in one place"
+            android:textSize="20sp"
+            android:background="@drawable/edittext_shape"
+            android:padding="10dp"
+            android:id="@+id/about_text"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="Speak Now"
+            android:textStyle="bold"
+            android:layout_margin="10dp"
+            android:backgroundTint="@color/black"
+            android:id="@+id/speak_button"/>
+
+    </LinearLayout>
+    </LinearLayout>
